@@ -3,20 +3,20 @@
 class SpecoraVerify < Formula
   desc "Independent, offline verifier for AI governance evidence bundles"
   homepage "https://github.com/SpecoraAI/specora-verify"
-  version "1.0.0"
+  version "2.0.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/SpecoraAI/specora-verify/releases/download/v1.0.0/specora-verify-darwin-arm64"
-      sha256 "ec87829374840a426eda0e0f304347b87c1fcdd7ca81abab9066a8b942cbaf86"
+      url "https://github.com/SpecoraAI/specora-verify/releases/download/v2.0.0/specora-verify-darwin-arm64"
+      sha256 "a866d047ad6dd6ad8e9eeca43625acd9509828edbcdc6c712d259292eca536e9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/SpecoraAI/specora-verify/releases/download/v1.0.0/specora-verify-linux-x86_64"
-      sha256 "7e2b48635b153e00e7722b189a60c0770f268cc7f247e30074dfa4dc277ad46d"
+      url "https://github.com/SpecoraAI/specora-verify/releases/download/v2.0.0/specora-verify-linux-x86_64"
+      sha256 "df034516e40315297bb14cecd28541c1e852bb935a7b58d3492bb151fb56053a"
     end
   end
 
@@ -29,6 +29,6 @@ class SpecoraVerify < Formula
   test do
     assert_match "specora-verify #{version}", shell_output("#{bin}/specora-verify --version")
     # The bundled golden-vector self-test must pass from the installed binary.
-    assert_match "PASS", shell_output("#{bin}/specora-verify vectors verify")
+    assert_match "Verdict: VERIFIED", shell_output("#{bin}/specora-verify vectors verify")
   end
 end
