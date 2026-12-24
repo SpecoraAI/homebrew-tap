@@ -3,20 +3,20 @@
 class SpecoraVerify < Formula
   desc "Independent, offline verifier for AI governance evidence bundles"
   homepage "https://github.com/SpecoraAI/specora-verify"
-  version "2.2.0"
+  version "2.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/SpecoraAI/specora-verify/releases/download/v2.2.0/specora-verify-darwin-arm64"
-      sha256 "2ade899ab0ab7282c46e9f522b469303f334c8511d8cca21a2317a9430058f24"
+      url "https://github.com/SpecoraAI/specora-verify/releases/download/v2.3.0/specora-verify-darwin-arm64"
+      sha256 "63b7f18bc6b4ad1a9b6d27bd6e80608a90a09d6e25a28ff8ed4daceb4d0f6648"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/SpecoraAI/specora-verify/releases/download/v2.2.0/specora-verify-linux-x86_64"
-      sha256 "6b28625237fe6bf9562a0fda25925cc610e37cbc3117061ba3eafc50bb4bf65b"
+      url "https://github.com/SpecoraAI/specora-verify/releases/download/v2.3.0/specora-verify-linux-x86_64"
+      sha256 "875013d174ef66dff2daed7784ef34dcf1be6a13052c81c7c6008eaf27889e3e"
     end
   end
 
